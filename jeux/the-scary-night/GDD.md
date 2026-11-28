@@ -1,9 +1,10 @@
 # THE SCARY NIGHT — Game Design Document
 
-> Version 0.1 — document de travail
+> Version 0.2 — document de travail
 > Plateforme : Roblox (PC, mobile, console, tablette)
 > Genre : horreur / survie / escape — coopératif 1 à 4 joueurs
 > Ambiance : hôtel de luxe Art déco, 1929
+> Langues : français et anglais
 
 ---
 
@@ -31,6 +32,17 @@ S'il atteint le hall avant l'aube, il passe la porte tournante et sort enfin de 
 - Des contrastes : le luxe et la fête (confettis, coupes de champagne, jazz) face à la décomposition et au silence.
 - Des **notes et journaux** du personnel racontent l'histoire, petit à petit, aux joueurs curieux.
 
+### 2.3 Le personnage du joueur
+- Chaque joueur joue avec **son propre avatar Roblox**. C'est ce qu'attendent les joueurs de la plateforme, et ça rend les clips partagés sur les réseaux plus personnels.
+- Pour rester dans l'univers, l'avatar reçoit à son arrivée un **accessoire d'époque** : une carte de clé de chambre en laiton accrochée à la ceinture, et la lanterne. Les cosmétiques payants (smoking, robe charleston) complètent le style 1929 sans l'imposer.
+- Dans l'histoire, les joueurs sont des **invités du réveillon** qui se sont assoupis dans leur chambre avant minuit.
+
+### 2.4 Les langues
+- **Français et anglais** dès le lancement.
+- Tous les textes du jeu (interface, notes, journaux, objets) passent par le **tableau de localisation** de Roblox, avec une version française et une version anglaise rédigées à la main. La traduction automatique de Roblox couvre les autres langues en complément.
+- Les voix (narrateur, Edgar Halloway, chuchotements) sont enregistrées **dans les deux langues** avec ElevenLabs : la voix originale en anglais, puis le doublage en français avec la même voix.
+- La page Roblox (titre, description, vignettes) existe aussi en deux versions.
+
 ---
 
 ## 3. La boucle de jeu
@@ -57,6 +69,21 @@ Entrer dans une salle → Fouiller (tiroirs, commodes, valises)
 | S'accroupir | Ctrl ou C | Bouton | B / rond |
 | Allumer la lanterne | F | Bouton | Y / triangle |
 | Retenir sa respiration (caché) | Espace | Bouton | A / croix |
+
+### 3.3 La cinématique d'introduction : « Minuit »
+Durée : **40 secondes environ**, jouée au début de chaque partie et **passable** dès la deuxième fois. Elle est réalisée **directement dans Roblox Studio** (caméra animée sur le décor du jeu), pour fonctionner sur tous les appareils.
+
+| Temps | Image | Son |
+|---|---|---|
+| 0 – 8 s | La salle de bal en pleine fête : lustres, confettis, couples qui dansent, orchestre de jazz. | Jazz entraînant, rires, verres qui trinquent. |
+| 8 – 14 s | Gros plan sur Edgar Halloway, coupe de champagne levée, sur l'estrade. | Halloway : *« Mesdames et messieurs… que cette fête ne finisse jamais. »* |
+| 14 – 22 s | Les invités comptent à rebours vers la grande horloge du hall. 10… 3, 2, 1… | Foule qui compte, la musique monte. |
+| 22 – 26 s | **Minuit.** L'horloge sonne un coup… puis les aiguilles **se figent**. | Un seul coup de cloche, puis un silence total. |
+| 26 – 32 s | Les lumières vacillent. Les invités ont disparu. Les confettis restent suspendus dans l'air. | Le gramophone ralentit et se déforme. |
+| 32 – 38 s | Plan sur la chambre 001 : l'avatar du joueur se réveille sur le lit. La porte est verrouillée. | Une sonnette de réception, au loin : « ding ». |
+| 38 – 40 s | Titre : **THE SCARY NIGHT**. | Coup sourd. Début de la partie. |
+
+En multijoueur, chaque joueur se réveille dans la chambre 001 avec son groupe.
 
 ---
 
@@ -293,9 +320,20 @@ Les prix seront ajustés selon les premiers résultats.
 
 ### 13.2 Lancement et acquisition
 - **TikTok / YouTube Shorts** : clips de frayeurs et réactions de joueurs (le format qui fonctionne le mieux pour l'horreur sur Roblox).
-- **Publicité Roblox** (*Sponsored Experiences*) : petit budget test au lancement, puis augmentation selon le taux de rétention.
+- **Publicité Roblox** (*Sponsored Experiences*) : petit budget test au lancement, puis augmentation selon le taux de rétention (voir 13.3).
 - **Discord** : communauté, annonces des mises à jour, retours des joueurs.
 - **Mises à jour régulières** : un nouveau monstre ou une nouvelle zone toutes les 4 à 6 semaines pour garder les joueurs.
+
+### 13.3 Budget publicitaire (recommandation, à valider)
+Le budget n'est pas encore fixé. Recommandation : **ne pas dépenser avant d'avoir prouvé que le jeu retient les joueurs.**
+
+| Phase | Budget indicatif | Objectif | Condition pour passer à la suite |
+|---|---|---|---|
+| 1. Lancement discret | 0 € | Faire tester 50 à 200 joueurs (amis, Discord, TikTok) et corriger | Pas de bug bloquant, retours positifs |
+| 2. Test payant | 100 à 300 € sur 1 à 2 semaines | Mesurer le coût par joueur et la rétention réelle | Bonne rétention à J1 (au moins 1 joueur sur 4 revient le lendemain) |
+| 3. Accélération | À fixer selon les résultats de la phase 2 | Augmenter le nombre de joueurs actifs pour remonter dans les recommandations Roblox | Les revenus en Robux couvrent une part croissante des dépenses |
+
+Pendant ce temps, le **contenu organique** (TikTok, Shorts, réactions de joueurs) reste le levier principal et ne coûte que du temps.
 
 ---
 
@@ -313,9 +351,12 @@ Les prix seront ajustés selon les premiers résultats.
 
 ---
 
-## 15. Questions ouvertes
+## 15. Décisions et questions ouvertes
 
-- [ ] Le personnage du joueur a-t-il une identité (un client, un employé de l'hôtel) ou est-ce l'avatar Roblox du joueur ?
-- [ ] Langues au lancement : anglais seul, ou anglais + français ?
-- [ ] Faut-il une courte cinématique d'introduction (le réveillon, minuit, l'horloge qui s'arrête) ?
-- [ ] Budget publicitaire de lancement ?
+### Décisions prises
+- [x] Personnage : l'avatar Roblox du joueur (section 2.3)
+- [x] Langues : français et anglais (section 2.4)
+- [x] Cinématique d'introduction : « Minuit » (section 3.3)
+
+### À décider
+- [ ] Budget publicitaire de lancement (recommandation en section 13.3)
