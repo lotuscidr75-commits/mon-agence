@@ -1,0 +1,17 @@
+{
+  "name": "the-scary-night",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": { "$path": "src/ReplicatedStorage/Shared" }
+    },
+    "ServerScriptService": {
+      "TheScaryNight": { "$path": "src/ServerScriptService" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "TheScaryNight": { "$path": "src/StarterPlayer/StarterPlayerScripts" }
+      }
+    }
+  }
+}

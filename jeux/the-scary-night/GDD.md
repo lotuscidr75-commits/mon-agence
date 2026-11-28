@@ -1,6 +1,6 @@
 # THE SCARY NIGHT — Game Design Document
 
-> Version 0.2 — document de travail
+> Version 0.3 — document de travail
 > Plateforme : Roblox (PC, mobile, console, tablette)
 > Genre : horreur / survie / escape — coopératif 1 à 4 joueurs
 > Ambiance : hôtel de luxe Art déco, 1929
@@ -35,7 +35,7 @@ S'il atteint le hall avant l'aube, il passe la porte tournante et sort enfin de 
 ### 2.3 Le personnage du joueur
 - Chaque joueur joue avec **son propre avatar Roblox**. C'est ce qu'attendent les joueurs de la plateforme, et ça rend les clips partagés sur les réseaux plus personnels.
 - Pour rester dans l'univers, l'avatar reçoit à son arrivée un **accessoire d'époque** : une carte de clé de chambre en laiton accrochée à la ceinture, et la lanterne. Les cosmétiques payants (smoking, robe charleston) complètent le style 1929 sans l'imposer.
-- Dans l'histoire, les joueurs sont des **invités du réveillon** qui se sont assoupis dans leur chambre avant minuit.
+- Dans l'histoire, les joueurs sont des **invités arrivés en retard au réveillon**, juste après minuit, quand l'hôtel est déjà pris au piège.
 
 ### 2.4 Les langues
 - **Français et anglais** dès le lancement.
@@ -80,10 +80,25 @@ Durée : **40 secondes environ**, jouée au début de chaque partie et **passabl
 | 14 – 22 s | Les invités comptent à rebours vers la grande horloge du hall. 10… 3, 2, 1… | Foule qui compte, la musique monte. |
 | 22 – 26 s | **Minuit.** L'horloge sonne un coup… puis les aiguilles **se figent**. | Un seul coup de cloche, puis un silence total. |
 | 26 – 32 s | Les lumières vacillent. Les invités ont disparu. Les confettis restent suspendus dans l'air. | Le gramophone ralentit et se déforme. |
-| 32 – 38 s | Plan sur la chambre 001 : l'avatar du joueur se réveille sur le lit. La porte est verrouillée. | Une sonnette de réception, au loin : « ding ». |
-| 38 – 40 s | Titre : **THE SCARY NIGHT**. | Coup sourd. Début de la partie. |
+| 32 – 38 s | Dehors, sous la neige, un taxi dépose l'avatar du joueur devant l'hôtel. Il est en retard pour le réveillon. | Vent, moteur qui s'éloigne, jazz étouffé derrière les portes. |
+| 38 – 40 s | Titre : **THE SCARY NIGHT**. | Coup sourd. Le prologue commence. |
 
-En multijoueur, chaque joueur se réveille dans la chambre 001 avec son groupe.
+### 3.4 Le prologue : « L'arrivée »
+Le prologue est **jouable**, puis il bascule en cinématique. Il dure **2 à 3 minutes**. Il présente l'hôtel, installe la peur et explique pourquoi le joueur se réveille dans la chambre 001.
+
+| Étape | Ce qui se passe | Ce que fait le joueur |
+|---|---|---|
+| 1. L'entrée | Le joueur pousse la porte tournante. Le hall est désert, les confettis flottent, l'horloge est arrêtée sur minuit. | Il marche librement. |
+| 2. Le long couloir | Un très long couloir Art déco mène aux ascenseurs. Lustres, portraits, tapis émeraude. Rien ne se passe… et c'est ce qui inquiète. | Il avance, explore, lit une première note. |
+| 3. L'ascenseur | Le groupe entre dans la cabine. La grille et les portes se referment, la cabine vibre et monte. L'indicateur passe de RDC à ÉTAGE 1. | Il attend les autres joueurs (8 secondes maximum). |
+| 4. L'étage 1 | « Ding. » Les portes s'ouvrent sur un couloir sombre. Dès que les joueurs sont sortis, le câble casse : étincelles, portes qui claquent, la cabine tombe dans le vide. | Plus de retour possible. |
+| 5. Le silence | Trois secondes de silence total. Puis un grognement derrière une porte de chambre. | Il se fige. |
+| 6. Damn Nocturne | Les lumières vacillent et clignotent. La porte s'ouvre à la volée et **Damn Nocturne** surgit, fonce sur le joueur le plus proche et **l'attrape par le col**. Il le soulève, face à face. | Commandes bloquées. La victime voit le monstre en gros plan, les autres regardent la scène. |
+| 7. GRRRR | Un **long et bruyant « GRRRR » assourdissant**, gros tremblement de l'image. | — |
+| 8. Le noir | Écran noir : **FIN DU PROLOGUE**. | — |
+| 9. Le réveil | Les joueurs se réveillent dans la **chambre 001** : **CHAPITRE 1 — Les chambres**. Damn Nocturne les y a enfermés. | La partie commence. |
+
+Ce prologue est aussi un **excellent support marketing** : la scène de l'ascenseur qui casse et l'attaque de Damn Nocturne sont le contenu idéal pour un trailer et des clips de réaction sur TikTok et les Shorts.
 
 ---
 
@@ -93,6 +108,7 @@ Les portes portent des **numéros de chambre** (001 à 100). Les salles sont gé
 
 | Portes | Zone | Particularités |
 |---|---|---|
+| Prologue | **L'arrivée** | Hall, long couloir, ascenseur, étage 1. Rencontre avec Damn Nocturne (voir 3.4). |
 | 001 – 024 | **Les chambres** | Couloirs, suites, salles de bain. Introduction des clés, des armoires et du premier monstre. |
 | 025 | **Ascenseur de service** | Point de passage. Boutique (pièces d'or). |
 | 026 – 049 | **Le fumoir et la bibliothèque** | Pièces sombres, rayonnages. Apparition du Comptable (discrétion obligatoire). |
@@ -150,6 +166,13 @@ Objectif : **30 modèles de salles** au lancement.
 ## 6. Les monstres
 
 Tous les monstres sont **originaux** et liés à l'histoire de l'hôtel. Chacun suit **une règle claire** que le joueur peut apprendre.
+
+### 6.0 Damn Nocturne — le gardien de la nuit
+- **Rôle** : l'antagoniste du prologue et le visage du jeu. C'est lui qui « accueille » les nouveaux arrivants et les enferme dans leur chambre.
+- **Apparence** (à concevoir) : une silhouette immense en livrée de nuit déchirée, qui se fond dans l'ombre. On ne distingue bien que son visage quand il attrape sa victime.
+- **Signature sonore** : le long « GRRRR » assourdissant. Ce son doit devenir **la marque du jeu**, celui que les joueurs reconnaissent dans les vidéos.
+- **Dans le prologue** : scène scriptée, impossible de lui échapper.
+- **Dans le reste du jeu** : à définir (voir section 15).
 
 ### 6.1 Le Majordome — *The Butler*
 - **Zone** : partout, à partir de la porte 005.
@@ -341,7 +364,7 @@ Pendant ce temps, le **contenu organique** (TikTok, Shorts, réactions de joueur
 
 | Étape | Contenu | Durée estimée |
 |---|---|---|
-| **1. Prototype** | 10 salles, clés, armoires, le Majordome, lumières qui vacillent | 2 à 3 semaines |
+| **1. Prototype** | Prologue « L'arrivée », 10 salles, clés, armoires, le Majordome, lumières qui vacillent | 2 à 3 semaines |
 | **2. Tranche verticale** | Portes 001 à 025 complètes, sons, interface, boutique de l'ascenseur | 3 à 4 semaines |
 | **3. Contenu** | Portes 026 à 099, Comptable, Groom, Danseuse | 4 à 6 semaines |
 | **4. Final et lobby** | Boss Halloway, lobby, multijoueur, sauvegarde | 2 à 3 semaines |
@@ -357,6 +380,9 @@ Pendant ce temps, le **contenu organique** (TikTok, Shorts, réactions de joueur
 - [x] Personnage : l'avatar Roblox du joueur (section 2.3)
 - [x] Langues : français et anglais (section 2.4)
 - [x] Cinématique d'introduction : « Minuit » (section 3.3)
+- [x] Prologue jouable « L'arrivée » avec Damn Nocturne (section 3.4)
 
 ### À décider
 - [ ] Budget publicitaire de lancement (recommandation en section 13.3)
+- [ ] Orthographe du monstre : « Damn Nocturne » ou « Dame Nocturne » (la Dame de la nuit) ?
+- [ ] Rôle de Damn Nocturne après le prologue : boss final à la place d'Edgar Halloway, monstre récurrent qui revient aux portes 25, 50 et 75, ou présence rare qui rôde dans tout l'hôtel ?
